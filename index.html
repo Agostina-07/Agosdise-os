@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1f1f1f">
+  <title>Agostina Morrone | Diseño Gráfico</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="header" id="siteHeader">
+    <a href="#inicio" class="logo" aria-label="Agostina Morrone, inicio">
+      <img src="./img/home/Logo.svg" alt="Logo de Agostina Morrone">
+    </a>
+
+    <button class="hamburger" id="btnMenu" type="button"
+      aria-expanded="false" aria-controls="mainNav"
+      aria-label="Abrir menú">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Principal">
+      <a href="proyectos.html">Proyectos</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="scrim" id="scrim" hidden></div>
+
+  <main>
+
+    <!-- PRESENTACIÓN -->
+    <section class="hero" id="inicio">
+      <div class="hero-texto">
+        <p class="eyebrow">PILOTO / DISEÑADORA GRÁFICA</p>
+
+        <h1>Agostina<br>Morrone</h1>
+
+        <p class="hero-subtitulo">
+          Precisa en el proceso.<br>
+          <span>Espontánea en el resultado.</span>
+        </p>
+
+        <a href="#circuito" class="hero-link">
+          RECORRÉ MI CIRCUITO ↓
+        </a>
+      </div>
+
+      <div class="hero-imagen">
+        <img src="./img/home/Mesa de trabajo 2.png" alt="Agostina Morrone">
+        <span class="foto-codigo">AM-777 / DRIVER PROFILE</span>
+      </div>
+    </section>
+
+
+    <!-- CIRCUITO INTERACTIVO -->
+    <section class="circuito" id="circuito">
+
+      <div class="seccion-intro">
+        <span class="circuito-numero-fondo" aria-hidden="true">01—07</span>
+        <p class="eyebrow">AM RACING TEAM / DRIVER PROFILE</p>
+        <h2>Un recorrido<br>por quién soy.</h2>
+        <p>Elegí una curva para conocer mi recorrido.</p>
+      </div>
+
+      <div class="pista">
+
+        <!-- PISTA DE CARRERAS -->
+        <svg class="pista-svg"
+          viewBox="0 0 900 1200"
+          preserveAspectRatio="none"
+          aria-hidden="true">
+
+          <!-- PIANOS -->
+          <path class="pista-pianos"
+            d="M 130 100
+               L 570 100
+               C 760 100 790 260 640 330
+               L 330 420
+               C 150 475 160 610 350 635
+               L 610 665
+               C 790 690 770 850 590 900
+               L 280 990
+               C 100 1040 150 1150 330 1150
+               L 760 1150" />
+
+          <!-- ASFALTO -->
+          <path class="pista-asfalto"
+            d="M 130 100
+               L 570 100
+               C 760 100 790 260 640 330
+               L 330 420
+               C 150 475 160 610 350 635
+               L 610 665
+               C 790 690 770 850 590 900
+               L 280 990
+               C 100 1040 150 1150 330 1150
+               L 760 1150" />
+
+          <!-- LÍNEA CENTRAL -->
+          <path class="pista-linea"
+            d="M 130 100
+               L 570 100
+               C 760 100 790 260 640 330
+               L 330 420
+               C 150 475 160 610 350 635
+               L 610 665
+               C 790 690 770 850 590 900
+               L 280 990
+               C 100 1040 150 1150 330 1150
+               L 760 1150" />
+
+          <!-- LÍNEA DE SALIDA -->
+          <path class="pista-salida" d="M 130 65 L 130 135" />
+
+          <!-- DETALLE DE BOXES -->
+          <path class="pista-boxes"
+            d="M 130 150 L 55 150 L 55 260 L 130 260" />
+        </svg>
+
+
+        <!-- IDENTIFICADORES DE SECTOR -->
+        <span class="sector sector-1">SECTOR 01</span>
+        <span class="sector sector-2">SECTOR 02</span>
+        <span class="sector sector-3">SECTOR 03</span>
+
+
+        <!-- BOTONES DE LAS SIETE CURVAS -->
+        <button class="curva" data-curva="0"
+          style="--x:15%; --y:8%;"
+          aria-label="Curva 1: Presentación"
+          aria-pressed="false">01</button>
+
+        <button class="curva" data-curva="1"
+          style="--x:78%; --y:23%;"
+          aria-label="Curva 2: Formación"
+          aria-pressed="false">02</button>
+
+        <button class="curva" data-curva="2"
+          style="--x:37%; --y:36%;"
+          aria-label="Curva 3: Herramientas"
+          aria-pressed="false">03</button>
+
+        <button class="curva" data-curva="3"
+          style="--x:72%; --y:57%;"
+          aria-label="Curva 4: Experiencia"
+          aria-pressed="false">04</button>
+
+        <button class="curva" data-curva="4"
+          style="--x:32%; --y:76%;"
+          aria-label="Curva 5: Método de trabajo"
+          aria-pressed="false">05</button>
+
+        <button class="curva" data-curva="5"
+          style="--x:57%; --y:91%;"
+          aria-label="Curva 6: Proyectos destacados"
+          aria-pressed="false">06</button>
+
+        <button class="curva curva-destacada" data-curva="6"
+          style="--x:84%; --y:96%;"
+          aria-label="Curva 7: Contacto"
+          aria-pressed="false">07</button>
+
+
+        <!-- TARJETA DINÁMICA ÚNICA -->
+        <article class="info-curva" id="info-curva" aria-live="polite">
+
+          <div class="info-cabecera">
+            <span id="info-numero">CURVA 01</span>
+            <span class="estado">● EN PISTA</span>
+          </div>
+
+          <p class="info-etiqueta" id="info-etiqueta">
+            PRESENTACIÓN DEL PILOTO
+          </p>
+
+          <h3 id="info-titulo">¿Quién soy?</h3>
+
+          <p id="info-texto">
+            Soy Agostina, estudiante de Diseño Gráfico en UADE.
+          </p>
+
+          <div class="info-pie">
+            <span id="info-codigo">AM / PROFILE</span>
+            <span>PORTFOLIO / 2026</span>
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <p class="pista-ayuda">
+        01—07 / SELECCIONÁ UNA CURVA PARA CONTINUAR
+      </p>
+
+
+      <!-- TEAM RADIO -->
+      <aside class="team-radio" aria-live="polite">
+
+        <div class="radio-cabecera">
+          <span class="radio-indicador"></span>
+          <span>AM RACING TEAM</span>
+          <span class="radio-frecuencia">TEAM RADIO / 07</span>
+        </div>
+
+        <div class="radio-contenido">
+          <span class="radio-label">MORRONE 777</span>
+          <p id="radio-mensaje">
+            «Precisa en el proceso. Espontánea en el resultado».
+          </p>
+        </div>
+
+        <div class="radio-pie">
+          <span>RADIO COMMS</span>
+          <span id="radio-sector">SECTOR 01 / ACTIVE</span>
+        </div>
+
+      </aside>
+
+    </section>
+
+
+    <!-- ACCESO A PROYECTOS -->
+    <section class="home-proyectos">
+
+      <div class="home-proyectos-contenido">
+        <span class="eyebrow">PRÓXIMA VUELTA / MIS TRABAJOS</span>
+
+        <h2>Cada proyecto,<br>un nuevo recorrido.</h2>
+
+        <p>
+          Explorá una selección de trabajos donde las ideas
+          toman forma a través del diseño, la identidad
+          y la comunicación visual.
+        </p>
+
+        <a href="proyectos.html" class="home-proyectos-link">
+          Explorar proyectos <span>↗</span>
+        </a>
+      </div>
+
+      <div class="home-proyectos-numero">
+        <span>AM</span>
+        <strong>777</strong>
+        <span>PORTFOLIO / 2026</span>
+      </div>
+
+    </section>
+
+
+    <!-- CONTACTO -->
+    <footer class="footer" id="contacto">
+
+      <div>
+        <p class="eyebrow">FIN DE VUELTA / PRÓXIMA SALIDA</p>
+        <h2>¿Creamos algo?</h2>
+        <p>Estoy lista para el próximo proyecto.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="mailto:agosmorrone@gmail.com">Email ↗</a>
+
+        <a href="https://www.instagram.com/agoosmorrone07/"
+          target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+
+        <a href="https://www.linkedin.com/in/agostina-morrone-87628827a/"
+          target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+
+      <p class="copyright">
+        © 2026 Agostina Morrone / Diseño Gráfico
+      </p>
+
+    </footer>
+
+  </main>
+</body>
+</html>
